@@ -9,12 +9,10 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
-
+sends electic pulses to flash light from input a to input b
 ## How to test
 
-Explain how to use your project
-
+to test this amazing chip you turn it on
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+N/A
