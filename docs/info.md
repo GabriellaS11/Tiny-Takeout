@@ -11,8 +11,7 @@ You can also include images in this folder and reference them in the markdown. E
 
 sends electic pulses to flash light from input a to input b
 ## How to test
-
-to test this amazing chip you turn it on
+Test the connections with output AND 
 ## External hardware
 
 N/A
